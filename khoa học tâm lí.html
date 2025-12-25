@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>AN TÂM AI – Hỗ trợ tâm lý cộng đồng</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #F1FAEE;
+            color: #1D3557;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #A8DADC;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 42px;
+        }
+
+        header p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        nav {
+            background-color: #457B9D;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: #1D3557;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #457B9D;
+        }
+
+        .intro {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .intro img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 12px;
+        }
+
+        .box-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .box {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .box h3 {
+            color: #1D3557;
+        }
+
+        .chatbox {
+            background-color: #E9F5F5;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        textarea {
+            width: 100%;
+            height: 100px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 12px 25px;
+            background-color: #457B9D;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1D3557;
+        }
+
+        footer {
+            background-color: #457B9D;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>AN TÂM AI</h1>
+    <p>Nền tảng trí tuệ nhân tạo hỗ trợ tâm lý cộng đồng</p>
+</header>
+
+<nav>
+    <a href="#gioithieu">Giới thiệu</a>
+    <a href="#chucnang">Chức năng</a>
+    <a href="#aitrogiup">AI trò chuyện</a>
+    <a href="#huongdan">Góc chữa lành</a>
+    <a href="#lienhe">Liên hệ</a>
+</nav>
+
+<section id="gioithieu">
+    <h2>🌱 Giới thiệu dự án</h2>
+    <div class="intro">
+        <div>
+            <p>
+                <strong>AN TÂM AI</strong> là dự án khoa học kỹ thuật ứng dụng trí tuệ nhân tạo
+                nhằm hỗ trợ sức khỏe tinh thần cho học sinh và cộng đồng.
+            </p>
+            <p>
+Dự án AN TÂM AI được xây dựng với mục tiêu tạo ra một không gian an toàn, thân thiện và hoàn toàn ẩn danh, nơi mọi người có thể tự do chia sẻ cảm xúc, giảm căng thẳng và tìm lại sự cân bằng trong đời sống tinh thần. Trước những áp lực ngày càng lớn từ học tập, gia đình và các mối quan hệ xã hội, đặc biệt đối với học sinh và giới trẻ, nhu cầu được lắng nghe và hỗ trợ tâm lý trở nên vô cùng cần thiết. Điểm nổi bật của dự án là việc xây dựng một trang web ứng dụng kiến thức Tin học lớp 12, cụ thể là ngôn ngữ HTML, giúp tạo nên giao diện đơn giản, dễ sử dụng và phù hợp với người dùng học đường. Bên cạnh đó, dự án còn kết hợp kỹ năng sử dụng trí tuệ nhân tạo, cho phép AI đóng vai trò như một người bạn tâm lý, hỗ trợ lắng nghe, phản hồi tích cực và đưa ra các gợi ý thư giãn tinh thần phù hợp. Thông qua AN TÂM AI, người dùng không chỉ được chăm sóc về mặt cảm xúc mà còn thấy được sự gắn kết giữa kiến thức học đường với thực tiễn cuộc sống, góp phần nâng cao nhận thức về sức khỏe tâm lý và giá trị nhân văn trong xã hội.
+            </p>
+        </div>
+        <img src="https://photo.znews.vn/w860/Uploaded/pirr/2020_12_13/E190858A_D601_445E_AD6C_CFA0BA0F23FF.jpg" width="3000" alt="Chăm sóc tinh thần"> 
+    </div>
+</section>
+
+<section id="chucnang">
+    <h2>💡 Chức năng chính</h2>
+    <div class="box-container">
+        <div class="box">
+		<a href="https://chatgpt.com/share/6947a910-4d50-800d-a01b-6c8db01922b4">
+            <h3>🤖 Người bạn AI</h3>
+            <p>Trò chuyện, lắng nghe và phản hồi bằng ngôn ngữ tích cực, không phán xét.</p>
+		</a>
+        </div>
+        <div class="box">
+		<a href="https://www.facebook.com/share/19u1T4jqGM/?mibextid=wwXIfr">
+            <h3>🔒 Ẩn danh & an toàn</h3>
+            <p>Không yêu cầu thông tin cá nhân, bảo vệ quyền riêng tư người dùng.</p>
+		</a>
+        </div>
+        <div class="box">
+		<a href="https://docs.google.com/forms/d/e/1FAIpQLSdGWsCD2_SGN-FbpT3yOzUdkQcXQ4ggOFZ4Z2M-ntvujPOrmw/viewform?usp=header">
+            <h3>📊 Khảo sát tâm lý</h3>
+            <p>Giúp người dùng tự đánh giá mức độ căng thẳng và cảm xúc.</p>
+		</a>
+        </div>
+        <div class="box">
+		<a href="https://docs.google.com/spreadsheets/d/14LzOvajuzgphm6OXbh996TmTPo1eD18E/edit?gid=1374621654#gid=1374621654">
+            <h3>🌼 Góc chữa lành</h3>
+            <p>Chia sẻ bài viết, lời khuyên tích cực, bài tập thư giãn.</p>
+		</a>
+        </div>
+    </div>
+</section>
+
+<section id="aitrogiup">
+    <h2>💬 Trò chuyện cùng AN TÂM AI</h2>
+	<a href="https://chatgpt.com/share/6947a910-4d50-800d-a01b-6c8db01922b4">
+    <div class="chatbox">
+        <p>Hãy viết điều bạn đang cảm thấy. AN TÂM AI luôn sẵn sàng lắng nghe.</p>
+        <textarea placeholder="Hôm nay bạn cảm thấy thế nào?"></textarea>
+	</a>
+        <br>
+		<a href="https://docs.google.com/forms/d/e/1FAIpQLSdGWsCD2_SGN-FbpT3yOzUdkQcXQ4ggOFZ4Z2M-ntvujPOrmw/viewform?usp=header">
+        <button>Gửi cho AN TÂM AI</button>
+		</a>
+        <p style="margin-top:15px; font-size:14px;">
+            * AI không thay thế chuyên gia tâm lý, chỉ hỗ trợ tinh thần ban đầu.
+        </p>
+    </div>
+</section>
+
+<section id="huongdan">
+    <h2>🌸 Góc chữa lành</h2>
+    <div class="intro">
+        <video src="vd.mp4" alt="Thư giãn" width="1025"  controls autoplay> </video> 
+        <div>
+            <ul>
+                <li>Hít thở sâu 5 phút mỗi ngày giúp cơ thể thả lỏng, giảm căng thẳng và ổn định cảm xúc.</li>
+                <li>Viết ra những điều khiến bản thân lo lắng để giải tỏa suy nghĩ tiêu cực và nhìn nhận vấn đề rõ ràng hơn.</li>
+                <li>Nghe nhạc nhẹ và dành thời gian nghỉ ngơi giúp tinh thần được xoa dịu, tái tạo năng lượng.</li>
+                <li>Chia sẻ với người mình tin tưởng để được lắng nghe, đồng cảm và nhận sự hỗ trợ tinh thần.</li>
+				<li>Tập thể dục nhẹ nhàng như đi bộ, giãn cơ hoặc chơi thể thao giúp giải phóng căng thẳng và cải thiện tâm trạng.</li>
+				<li>Ngủ đủ giấc và sinh hoạt điều độ để cơ thể hồi phục, tinh thần ổn định và dễ kiểm soát cảm xúc hơn.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="lienhe">
+    <h2>📞 Liên hệ & hỗ trợ</h2>
+    <p style="text-align:center;">
+        Fanpage: <strong>AN TÂM AI</strong> <br>
+        Email: <strong>antamai.connect@gmail.com</strong><br>
+        Dành cho học sinh – cộng đồng – giáo dục
+    </p>
+</section>
+
+<footer>
+    <p>© 2025 AN TÂM AI – Dự án Khoa học Kỹ thuật THPT</p>
+</footer>
+
+</body>
+</html>
